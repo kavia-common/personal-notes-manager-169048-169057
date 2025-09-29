@@ -1,5 +1,7 @@
 class HealthService {
+    // PUBLIC_INTERFACE
     getStatus() {
+      /** Returns basic service health info. */
       return {
         status: 'ok',
         message: 'Service is healthy',

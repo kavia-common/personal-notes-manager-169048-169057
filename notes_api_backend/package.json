@@ -1,7 +1,7 @@
 {
-    "name": "minimal-express-app",
+    "name": "notes-api-backend",
     "version": "1.0.0",
-    "description": "Minimal Express app with scalable structure",
+    "description": "Personal Notes Manager - RESTful API (Ocean Professional)",
     "main": "src/server.js",
     "scripts": {
         "start": "node src/server.js",
@@ -13,6 +13,9 @@
         "cors": "2.8.5",
         "dotenv": "^16.3.1",
         "express": "^4.18.2",
+        "joi": "^17.9.2",
+        "morgan": "^1.10.0",
+        "pg": "^8.11.3",
         "swagger-jsdoc": "^6.2.8",
         "swagger-ui-express": "^5.0.1"
     },
